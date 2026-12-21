@@ -1,0 +1,11 @@
+# 실제 사용 기록·결과물·비밀 열쇠는 저장소에 넣지 않는다
+data/
+outputs/
+workspace/
+data-mock/
+outputs-mock/
+room-key.txt
+public-url.txt
+node_modules/
+# 내 PC 경로가 든 개인 설정 (채용공고 자동화 연결용)
+projects.json
